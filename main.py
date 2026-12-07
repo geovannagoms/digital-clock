@@ -64,11 +64,11 @@ def atualizar_relogio():
     )
 
     if agora.hour < 12:
-        saudacao.config(text="Bom dia!")
+        saudacao.config(text="bom dia!")
     elif agora.hour < 18:
-        saudacao.config(text="Boa tarde!")
+        saudacao.config(text="boa tarde!")
     else:
-        saudacao.config(text="Boa noite!")
+        saudacao.config(text="boa noite!")
 
     janela.after(1000, atualizar_relogio)
 
